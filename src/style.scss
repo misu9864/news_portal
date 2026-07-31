@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400;1,500;1,600&family=Oregano&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300;400;500&family=Finlandica:ital,wght@0,400;1,500;1,600&family=Oregano&display=swap');
+@media (min-width: 1200px) {
+    .container {
+      max-width: 1170px;
+    }
+  }
+  *{
+    margin: 0;
+    padding: 0;
+  }
+  a{
+    text-decoration: none;
+  }
+  //top part black bg
+.left{
+    color: #ddd;
+    li{
+        list-style: none;
+        a{
+            color: #ddd;
+        }
+        i{
+            display: inline-block;
+            border-left: 1px solid #fff;
+            font-size: 12px;
+        }
+    }
+} 
+//navbar
+.dropdown{
+  &:hover{ 
+    .dropdown-menu{
+        display: block;
+    }
+}
+}
+//dropdown 
+.bg{
+  background-color: #ff322e;
+  .nav-item {
+    letter-spacing: 1px;
+    &:hover{
+      background-color: #e91b17;
+    }
+  }
+    .drop{
+      a{
+        color: #b7b6b6;
+        font-size: 14px;
+        background-color: transparent !important;
+        &:hover{
+          color: #da514e;
+        }
+        
+      }
+    background-color: #000;
+    line-height: 35px
+  }
+}
+//search btn
+.sear{
+  background: #e91b17;;
+    border: none;
+    &:focus{
+      border: none;
+      box-shadow: none;
+    }
+}
+.search{
+  right: 11px;
+  top: 6px;
+}
+//image hover
+.brown{
+ &:hover{
+  img{
+    opacity: 0.7;
+    transition: 0.9s;
+  }
+   h5{
+    text-decoration: underline;
+   }   
+  }
+.mic{
+  top: 170px;
+}
+.mic1{
+  top: 125px;
+}
+.mic2{
+  bottom: 25px;
+}
+}
+//news category
+.news{
+  color: #757575;
+ &:hover{
+  background-color: #ff322e;
+  padding-left: 35px;
+    color: #fff;
+    transition: 0.9s;
+ }
+}
+//borders after headlines
+.a{
+  border-bottom: 10px solid #e91b17;
+}
+//subscribe btn
+.dam{
+  background-color: #e91b17;
+  color: #fff;
+  width: 100%;
+  border-radius: 0px;
+}
+//p of sports news
+.des{
+  letter-spacing: 1px;
+  font-family: 'Finlandica', sans-serif;
+}
+//footer
+.footsub{
+  .btn{
+    border-radius: 0px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    color: #ddd;
+    &:hover{
+      background-color: #ff322e;
+      color: #fff;
+      border: 1px solid #ff322e;
+    }
+  }
+}
+//footer icons
+.new{
+  li{
+    list-style: none;
+    height: 30px;
+    width: 30px;
+    margin:0px 4px ;
+    background-color: #ff322e;
+    text-align: center;
+    a{
+      text-decoration: none;
+      color: #fff; 
+    }
+  }
+}
+//for health 
+.health{
+  font-family: 'Finlandica', sans-serif;
+}
+.link{
+  background-color: #ff322e;
+  color: #fff;
+  border: none;
+}
+.det{
+  h1{
+    font-family: 'Big Shoulders Display', cursive;
+    letter-spacing: 2px;
+    font-size: 70px;
+  }
+}
+//details
+  .add{
+   
+    display: none;
+  }
+.card:hover{
+  .zoom{
+   transform: translate(0px,-50px);
+   transition: 0.9s;
+  }
+  .image{
+    opacity: 0.5;
+  }
+   .add{
+       position: absolute;
+       background-color: #e91b17;
+       height: 30px;
+       width: 30px;
+       display: block;
+       top: 14px; 
+       left: 175px;
+       transform: translate(0px,-100px);
+   }
+}
+.himage:hover{
+  overflow: hidden;
+  img{
+   transform: scale(1.1);
+  transition: 0.9s; 
+  }
+}
+.worldtop{
+  img{
+    opacity: 0.7;
+  }
+  img:hover{
+  transition: 0.9s;
+  opacity: 1;
+  transform: scale(0.8);
+}
+}
+.owl{
+  height: 300px;
+  object-fit: cover;
+}
+.enter{
+  font-size: 40px;
+  color: #1f1f1f;
+  &:hover{
+    color: #e91b17;
+    transition: 0.7s;
+  }
+}
+.entertop{
+  box-shadow: 3px 0 16px 5px rgba(2, 2, 24, 0.08);
+}
